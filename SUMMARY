@@ -1,0 +1,1 @@
+Per-app bypass for obscured touch filtering (FLAG_WINDOW_IS_OBSCURED) on LSPosed. Only selected apps are affected; disabled by default.
